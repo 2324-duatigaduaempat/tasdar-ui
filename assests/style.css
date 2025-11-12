@@ -1,0 +1,14 @@
+/* assets/style.css */
+:root {
+  --bg:#0b1220; --panel:#111827; --border:#1f2937; --text:#e5e7eb; --muted:#94a3b8;
+  --accent:#5e60ce; --danger:#f43f5e;
+}
+*{box-sizing:border-box} body{margin:24px;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Arial}
+h1,h2,h3{margin:0 0 12px} a{color:#93c5fd;text-decoration:none}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;margin:0 0 16px}
+.row{display:flex;gap:12px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;background:#888}
+.input{padding:10px;border-radius:10px;border:1px solid var(--border);background:#0f172a;color:var(--text);flex:1}
+.btn{padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+code,pre{color:#93c5fd}
+.footer{opacity:.7;font-size:12px;margin-top:12px}

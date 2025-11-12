@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>TAS.DAR UI — Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <h2>TAS.DAR • Dashboard</h2>
+
+  <div class="card">
+    <h3>Pulse Monitor</h3>
+    <div class="row">
+      <div id="pulse-dot" class="dot"></div>
+      <div id="pulse-text" style="font-family:monospace">waiting…</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Ethic & Resonance</h3>
+    <pre id="ethic-box">loading…</pre>
+  </div>
+
+  <div class="card">
+    <h3>Navigation</h3>
+    <div class="row">
+      <a class="btn" href="chat.html">Pergi ke Chat</a>
+    </div>
+    <div class="footer">API: <code id="api-url"></code></div>
+  </div>
+
+  <script>document.getElementById('api-url').textContent = window.API_BASE_URL;</script>
+  <script src="js/pulse.js"></script>
+  <script src="js/ethic.js"></script>
+</body>
+</html>
